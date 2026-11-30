@@ -1,8 +1,10 @@
-def add(a, b):
-    return a + b
+from math_utils import add, square
 
-def multiply(a, b):
-    return a * b
+x = 4
+y = 3
 
-def square(n):
-    return multiply(n, n)
+total = add(x, y)
+print("Sum:", total)            # Sum: 7
+
+result = square(total)
+print("Square of sum:", result) # Square of sum: 49
